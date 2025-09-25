@@ -14,6 +14,6 @@ This project scrapes the **top headlines from Times of India** using Python, `re
 - The top 20 headlines will be saved in headlines.txt.
 
 ## Deliverables
-news_scraper.py → Python script
-headlines.txt → Headlines output
-README.md → Project documentation
+- news_scraper.py → Python script
+- headlines.txt → Headlines output
+- README.md → Project documentation
